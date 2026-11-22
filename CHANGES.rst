@@ -38,6 +38,8 @@ Changelog
 - added the `to-phoneme-vocab` writer that generates a JSON file from the collected phonemes
 - the readers `from-adams-sp/-cl` and `from-txt-sp/-cl` now support reading just the annotations (speech or classification)
 - fixed duplication of data for filters `rename` and `sanitize-name` to handle in-memory items
+- the filters `block`, `sub-process`, `tee`, `trigger` and `stop` now can use a value generated with
+  the specified data-formatter instead of a meta-data value
 
 
 0.1.0 (2025-10-31)
