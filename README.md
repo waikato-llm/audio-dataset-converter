@@ -60,19 +60,20 @@ readers (22):
    from-pyfunc, from-storage, from-styletts2-sp, from-subdir-cl, 
    from-text-file, from-txt-cl, from-txt-sp, get-email, list-files, 
    poll-dir, shell-exec, start, watch-dir
-filters (52):
-   annotations-from-storage, annotations-to-storage, attach-metadata, 
-   block, change-volume, check-duplicate-filenames, convert-to-mono, 
-   convert-to-wav, copy-files, count-data, delete-storage, 
-   detect-watermark, discard-by-name, discard-negatives, 
-   embed-watermark, generate-chunks, get-metadata, list-to-sequence, 
-   log-data, log-placeholder*, log-variable, max-records, metadata, 
-   metadata-from-name, metadata-to-placeholder*, metadata-to-variable, 
-   move-files, normalize-loudness, normalize-peak, passthrough, 
-   phonemize, pitch-shift, pyfunc-filter, randomize-records, 
-   record-window, rename, resample, sample, sanitize-name, set-metadata, 
-   set-placeholder*, set-storage, set-variable, sleep, split-records, 
-   stop, strip-annotations, sub-process, tee, time-stretch, trigger, 
+filters (54):
+   annotations-from-storage, annotations-to-metadata, 
+   annotations-to-storage, attach-metadata, block, change-volume, 
+   check-duplicate-filenames, convert-to-mono, convert-to-wav, 
+   copy-files, count-data, delete-storage, detect-watermark, 
+   discard-by-name, discard-negatives, embed-watermark, generate-chunks, 
+   get-metadata, list-to-sequence, log-data, log-placeholder*, 
+   log-variable, max-records, metadata, metadata-from-name, 
+   metadata-to-placeholder*, metadata-to-variable, move-files, 
+   normalize-loudness, normalize-peak, passthrough, phonemize, 
+   pitch-shift, pyfunc-filter, randomize-records, record-window, rename, 
+   resample, sample, sanitize-name, set-metadata, set-placeholder*, 
+   set-storage, set-variable, sleep, speech-match, split-records, stop, 
+   strip-annotations, sub-process, tee, time-stretch, trigger, 
    trim-silence
 writers (24):
    console, delete-files, send-email, to-adams-cl, to-adams-sp, 

@@ -69,6 +69,7 @@
 * [set-storage](set-storage.md)
 * [set-variable](set-variable.md)
 * [sleep](sleep.md)
+* [speech-match](speech-match.md)
 * [split-records](split-records.md)
 * [stop](stop.md)
 * [strip-annotations](strip-annotations.md)

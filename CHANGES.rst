@@ -41,6 +41,7 @@ Changelog
 - the filters `block`, `sub-process`, `tee`, `trigger` and `stop` now can use a value generated with
   the specified data-formatter instead of a meta-data value
 - added generic data-formatters: `df-name`, `df-meta-data`
+- added `speech-match` filter for flagging speech in the meta-data that match the supplied regexp
 
 
 0.1.0 (2025-10-31)
