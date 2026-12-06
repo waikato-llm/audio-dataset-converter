@@ -144,12 +144,15 @@ class PiperSpeechReader(Reader, VariableSupporter):
                 if not os.path.exists(audio):
                     self.logger().warning("Audio file not found: %s" % audio)
                     yield None
+                    return None
 
                 meta = None
                 if speaker is not None:
                     meta = {self.speaker_key: speaker}
 
                 yield SpeechData(source=audio, annotation=text, metadata=meta)
+
+        return None
 
     def has_finished(self) -> bool:
         """

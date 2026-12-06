@@ -127,8 +127,11 @@ class HuggingFaceAudioFolderSpeechReader(Reader, VariableSupporter):
                 if not os.path.exists(audio):
                     self.logger().warning("Audio file not found: %s" % audio)
                     yield None
+                    return None
 
                 yield SpeechData(source=audio, annotation=row['transcription'])
+
+        return None
 
     def has_finished(self) -> bool:
         """

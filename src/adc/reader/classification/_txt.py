@@ -145,6 +145,7 @@ class TxtAudioClassificationReader(Reader, VariableSupporter, AnnotationsOnlyRea
             if audio is None:
                 self.logger().warning("No associated audio file found: %s" % self._current_input)
                 yield None
+                return None
             audio_name = os.path.splitext(os.path.basename(audio))[0] + ".wav"
 
         # speaker present?
@@ -164,6 +165,7 @@ class TxtAudioClassificationReader(Reader, VariableSupporter, AnnotationsOnlyRea
                 self.speaker_key: speaker
             })
         yield result
+        return None
 
     def has_finished(self) -> bool:
         """

@@ -155,6 +155,7 @@ class CommonVoiceSpeechReader(Reader, VariableSupporter):
                 if not os.path.exists(audio):
                     self.logger().warning("Audio file not found: %s" % audio)
                     yield None
+                    return None
 
                 meta = {
                     "client_id": row["client_id"],
@@ -165,6 +166,7 @@ class CommonVoiceSpeechReader(Reader, VariableSupporter):
                     "locale": row["locale"],
                 }
                 yield SpeechData(source=audio, annotation=row['sentence'], metadata=meta)
+        return None
 
     def has_finished(self) -> bool:
         """
