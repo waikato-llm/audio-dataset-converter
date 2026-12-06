@@ -40,6 +40,7 @@
 * [discard-by-name](discard-by-name.md)
 * [discard-negatives](discard-negatives.md)
 * [embed-watermark](embed-watermark.md)
+* [flag-numbers](flag-numbers.md)
 * [generate-chunks](generate-chunks.md)
 * [get-metadata](get-metadata.md)
 * [list-to-sequence](list-to-sequence.md)

@@ -42,6 +42,7 @@ Changelog
   the specified data-formatter instead of a meta-data value
 - added generic data-formatters: `df-name`, `df-meta-data`
 - added `speech-match` filter for flagging speech in the meta-data that match the supplied regexp
+- added `flag-numbers` filter for identifying numbers (int and float) in the speech annotation and recording it in the meta-data
 
 
 0.1.0 (2025-10-31)

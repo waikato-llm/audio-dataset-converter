@@ -5,6 +5,7 @@ from ._change_volume import ChangeVolume
 from ._convert_to_mono import ConvertToMono
 from ._convert_to_wav import ConvertToWav
 from ._discard_negatives import DiscardNegatives
+from ._flag_numbers import FlagNumbers
 from ._generate_chunks import GenerateChunks
 from ._normalize_peak import NormalizePeak
 from ._normalize_loudness import NormalizeLoudness
