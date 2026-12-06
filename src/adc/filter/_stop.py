@@ -16,5 +16,5 @@ class Stop(KStop):
         :return: the plugins (name -> plugin)
         :rtype: dict
         """
-        from idc.registry import available_data_formatters
+        from adc.registry import available_data_formatters
         return available_data_formatters()
