@@ -6,7 +6,7 @@ from typing import List
 
 from wai.logging import LOGGING_WARNING
 
-from seppl.variables import InputBasedVariableSupporter, variable_list
+from seppl.variables import InputBasedVariableSupporter, variable_list, MetaDataBasedVariableSupporter
 from kasperl.api import SplittableStreamWriter, make_list
 from adc.api import AudioData
 
@@ -19,7 +19,7 @@ OUTPUT_TYPES = [
 ]
 
 
-class LoudnessWriter(SplittableStreamWriter, InputBasedVariableSupporter):
+class LoudnessWriter(SplittableStreamWriter, InputBasedVariableSupporter, MetaDataBasedVariableSupporter):
 
     def __init__(self, output_file: str = None, output_type: str = None,
                  split_names: List[str] = None, split_ratios: List[int] = None, split_group: str = None,
@@ -113,7 +113,7 @@ class LoudnessWriter(SplittableStreamWriter, InputBasedVariableSupporter):
         :param data: the data to write (single record or iterable of records)
         """
         for item in make_list(data):
-            out_file = self.session.expand_variables(self.output_file)
+            out_file = self.session.expand_variables(self.output_file, metadata=item.get_metadata())
             if self.splitter is not None:
                 split = self.splitter.next(item=item.audio_name)
                 out_file = os.path.join(os.path.dirname(out_file), split, os.path.basename(out_file))

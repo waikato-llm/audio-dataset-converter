@@ -3,13 +3,13 @@ import os
 from typing import List, Iterable
 
 from kasperl.api import SplittableBatchWriter, AnnotationsOnlyWriter, add_annotations_only_writer_param
-from seppl.variables import InputBasedVariableSupporter, variable_list
+from seppl.variables import InputBasedVariableSupporter, variable_list, MetaDataBasedVariableSupporter
 from wai.logging import LOGGING_WARNING
 
 from adc.api import SpeechData, FORMAT_WAV, FORMAT_EXTENSIONS
 
 
-class StyleTTS2Writer(SplittableBatchWriter, AnnotationsOnlyWriter, InputBasedVariableSupporter):
+class StyleTTS2Writer(SplittableBatchWriter, AnnotationsOnlyWriter, InputBasedVariableSupporter, MetaDataBasedVariableSupporter):
 
     def __init__(self, output_dir: str = None, metadata: str = None, rel_path: str = None, speaker_key: str = None,
                  annotations_only: bool = None,
@@ -125,7 +125,7 @@ class StyleTTS2Writer(SplittableBatchWriter, AnnotationsOnlyWriter, InputBasedVa
         :type data: Iterable
         """
         for item in data:
-            sub_dir = self.session.expand_variables(self.output_dir)
+            sub_dir = self.session.expand_variables(self.output_dir, metadata=item.get_metadata())
             if self.splitter is not None:
                 split = self.splitter.next(item=item.audio_name)
                 sub_dir = os.path.join(sub_dir, split)

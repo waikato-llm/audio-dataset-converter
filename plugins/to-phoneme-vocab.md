@@ -28,3 +28,9 @@ options:
                         and words with double-space or treated as single-
                         character. (default: False)
 ```
+
+Available variables:
+
+* `{HOME}`: The home directory of the current user.
+* `{CWD}`: The current working directory.
+* `{TMP}`: The temp directory.

@@ -4,12 +4,12 @@ from typing import List
 
 from wai.logging import LOGGING_WARNING
 
-from seppl.variables import InputBasedVariableSupporter, variable_list
+from seppl.variables import InputBasedVariableSupporter, variable_list, MetaDataBasedVariableSupporter
 from kasperl.api import SplittableStreamWriter, make_list, AnnotationsOnlyWriter, add_annotations_only_writer_param
 from adc.api import AudioClassificationData
 
 
-class TxtAudioClassificationWriter(SplittableStreamWriter, AnnotationsOnlyWriter, InputBasedVariableSupporter):
+class TxtAudioClassificationWriter(SplittableStreamWriter, AnnotationsOnlyWriter, InputBasedVariableSupporter, MetaDataBasedVariableSupporter):
 
     def __init__(self, output_dir: str = None, annotations_only: bool = None,
                  speaker_suffix: str = None, speaker_key: str = None, file_ext: str = None,
@@ -121,7 +121,7 @@ class TxtAudioClassificationWriter(SplittableStreamWriter, AnnotationsOnlyWriter
         :param data: the data to write (single record or iterable of records)
         """
         for item in make_list(data):
-            sub_dir = self.session.expand_variables(self.output_dir)
+            sub_dir = self.session.expand_variables(self.output_dir, metadata=item.get_metadata())
             if self.splitter is not None:
                 split = self.splitter.next(item=item.audio_name)
                 sub_dir = os.path.join(sub_dir, split)

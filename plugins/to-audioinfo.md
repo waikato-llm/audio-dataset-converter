@@ -26,3 +26,9 @@ options:
   -f {csv,json}, --output_format {csv,json}
                         The format to use for the output. (default: text)
 ```
+
+Available variables:
+
+* `{HOME}`: The home directory of the current user.
+* `{CWD}`: The current working directory.
+* `{TMP}`: The temp directory.

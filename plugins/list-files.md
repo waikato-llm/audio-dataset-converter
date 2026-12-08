@@ -26,3 +26,9 @@ options:
   --as_list             Whether to forward the files as a list or one by one.
                         (default: False)
 ```
+
+Available variables:
+
+* `{HOME}`: The home directory of the current user.
+* `{CWD}`: The current working directory.
+* `{TMP}`: The temp directory.

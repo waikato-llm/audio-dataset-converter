@@ -27,3 +27,9 @@ options:
                         use; Supported variables: {HOME}, {CWD}, {TMP}
                         (default: None)
 ```
+
+Available variables:
+
+* `{HOME}`: The home directory of the current user.
+* `{CWD}`: The current working directory.
+* `{TMP}`: The temp directory.

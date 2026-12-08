@@ -64,3 +64,9 @@ options:
                         The optional variable name to store the SUBJECT under,
                         without curly brackets. (default: None)
 ```
+
+Available variables:
+
+* `{HOME}`: The home directory of the current user.
+* `{CWD}`: The current working directory.
+* `{TMP}`: The temp directory.

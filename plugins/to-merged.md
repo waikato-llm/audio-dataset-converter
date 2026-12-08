@@ -33,3 +33,9 @@ options:
                         The separator to use when merging annotations, use \n
                         and \t for newline and separator. (default: )
 ```
+
+Available variables:
+
+* `{HOME}`: The home directory of the current user.
+* `{CWD}`: The current working directory.
+* `{TMP}`: The temp directory.

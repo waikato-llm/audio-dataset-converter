@@ -35,3 +35,9 @@ options:
                         label (default: None)
   --annotations_only    Reads only the annotations. (default: False)
 ```
+
+Available variables:
+
+* `{HOME}`: The home directory of the current user.
+* `{CWD}`: The current working directory.
+* `{TMP}`: The temp directory.

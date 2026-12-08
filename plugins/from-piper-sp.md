@@ -37,3 +37,9 @@ options:
   -r REL_PATH, --rel_path REL_PATH
                         The relative path to the audio files. (default: wav)
 ```
+
+Available variables:
+
+* `{HOME}`: The home directory of the current user.
+* `{CWD}`: The current working directory.
+* `{TMP}`: The temp directory.

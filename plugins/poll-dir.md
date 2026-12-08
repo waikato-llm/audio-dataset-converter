@@ -48,3 +48,9 @@ options:
                         The maximum number of files in a single poll; <1 for
                         unlimited (default: -1)
 ```
+
+Available variables:
+
+* `{HOME}`: The home directory of the current user.
+* `{CWD}`: The current working directory.
+* `{TMP}`: The temp directory.
