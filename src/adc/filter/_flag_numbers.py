@@ -113,5 +113,6 @@ class FlagNumbers(BatchFilter):
             item_new.set_metadata(meta)
             if len(numbers) > 0:
                 self.logger().info("%s: # numbers: %d" % (item.audio_name, len(numbers)))
+            result.append(item_new)
 
         return flatten_list(result)
