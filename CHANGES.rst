@@ -17,8 +17,8 @@ Changelog
 - added the `change-volume` filter
 - added support for data-formatters with `df-audio-data` specifically for audio data
 - using `seppl.variables` now
-- requires seppl>=0.3.1 now
-- requires kasperl>=0.0.2 now
+- requires seppl>=0.3.2 now
+- requires kasperl>=0.0.4 now
 - added plugin hierarchy for `Phonemizer` plugins and `phonemize` filter that applies a phonemizer
   to the text of speech data
 - added plugin hierarchy for `WatermarkerApplicator` plugins and `embed-watermark` filter that applies a watermark algorithm
